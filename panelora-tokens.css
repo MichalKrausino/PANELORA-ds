@@ -1,0 +1,123 @@
+/*
+ * PANELORA DESIGN SYSTEM v3 — CSS TOKENS
+ * Czech e-commerce: PVC, 3D WPC & PU Stone wall panels
+ * USP: "Instalace za 1 den" (Installation in 1 day)
+ * Philosophy: Natural Premium · Warm Authority · Neuromarketing-optimized
+ * Google Fonts: Cinzel + Cormorant Garamond + Inter
+ */
+
+:root {
+
+  /* ── BRAND: FOREST GREEN ── */
+  --brand-forest-deep:   #1C3D2E;  /* logo, dark hero sections */
+  --brand-forest:        #2A5740;  /* primary brand, buttons */
+  --brand-forest-mid:    #3D7A5C;  /* hover states, links */
+  --brand-forest-sage:   #6BA889;  /* light decorative accent */
+  --brand-forest-pale:   #E8F2EC;  /* tinted section bg, badges */
+
+  /* ── CTA: TERRACOTTA ── */
+  --cta-terra:           #7C3626;  /* primary CTA buttons — DO NOT use red */
+  --cta-hover:           #963E2B;
+  --cta-active:          #5E2A1D;
+  --cta-pale:            #F9EDE9;  /* CTA tint backgrounds */
+
+  /* ── ACCENT: GOLD ── */
+  --brand-gold:          #B8942A;  /* decorative only — NEVER as text on white */
+  --brand-gold-light:    #D4AE4E;
+  --brand-gold-pale:     #FBF5E6;
+  --gold-text:           #8B6914;  /* gold text on white (AA 5.1:1) */
+  --gold-text-on-dark:   #D4AE4E;  /* gold text on dark bg (AA 6.2:1) */
+
+  /* ── BACKGROUNDS: WARM NEUTRAL SCALE ── */
+  --bg-ivory:            #FDFAF6;  /* main page bg — never pure white */
+  --bg-cream:            #F7F1E8;  /* alternate sections, cards */
+  --bg-parchment:        #F2EBD9;  /* editorial sections */
+  --bg-sand:             #EEE4D4;  /* product tiles */
+  --bg-warm:             #EAE0CF;
+  --bg-warm-dark:        #E0D3BE;
+  --bg-warm-stone:       #E4D5C1;
+  --bg-linen:            #D4C0A8;
+  --bg-forest:           #2A5740;  /* brand dark section */
+  --bg-espresso:         #1E1B17;  /* darkest sections */
+  --bg-deep:             #100E0C;  /* footer, overlays */
+
+  /* ── TEXT ── */
+  --text-primary:        #1E1B17;  /* headings — espresso, not black */
+  --text-secondary:      #4A3F35;  /* body, descriptions */
+  --text-muted:          #6B5F56;  /* labels, meta */
+  --text-faint:          #7A6E64;  /* placeholders — min. AA-Large */
+  --text-disabled:       #A89D94;  /* disabled only — never for readable text */
+  --text-on-dark:        #F7F1E8;  /* on dark backgrounds */
+  --text-on-dark-soft:   rgba(247,241,232,.72);
+  --sage-text:           #3D7A5C;  /* sage green text on white (AA 5.4:1) */
+
+  /* ── BORDERS ── */
+  --border-subtle:       rgba(74,63,53,.12);
+  --border-light:        rgba(74,63,53,.15);
+  --border-medium:       rgba(74,63,53,.22);
+  --border-strong:       rgba(74,63,53,.40);
+  --border-forest:       rgba(42,87,64,.25);
+  --border-gold:         rgba(184,148,42,.35);
+
+  /* ── TYPOGRAPHY ── */
+  --font-display:    'Cinzel', Georgia, serif;        /* logo, hero headlines — Roman authority */
+  --font-editorial:  'Cormorant Garamond', Georgia, serif; /* body editorial, quotes — luxury */
+  --font-ui:         'Inter', system-ui, sans-serif;  /* UI, labels, buttons — clarity */
+
+  /* ── TYPE SCALE (Major Third 1.25) ── */
+  --text-2xs:  10px;
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-md:   18px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  30px;
+  --text-3xl:  38px;
+  --text-4xl:  48px;
+  --text-5xl:  60px;
+  --text-6xl:  76px;
+  --text-7xl:  96px;
+
+  /* ── LINE HEIGHT ── */
+  --leading-tight:   1.1;   /* display, hero h1 */
+  --leading-snug:    1.25;  /* headings */
+  --leading-normal:  1.4;   /* editorial body */
+  --leading-relaxed: 1.6;   /* UI body */
+  --leading-loose:   1.8;   /* long-form text */
+
+  /* ── LETTER SPACING ── */
+  --tracking-tight:   -1px;
+  --tracking-wide:     1px;
+  --tracking-widest:   4px;   /* Cinzel logo only */
+  --tracking-caps:     0.08em; /* uppercase labels */
+
+  /* ── SPACING (8px grid) ── */
+  --sp-1:   4px;  --sp-2:   8px;  --sp-3:  12px;  --sp-4:  16px;
+  --sp-5:  20px;  --sp-6:  24px;  --sp-8:  32px;  --sp-10: 40px;
+  --sp-12: 48px;  --sp-16: 64px;  --sp-20: 80px;  --sp-24: 96px;
+  --sp-32:128px;
+
+  /* ── BORDER RADIUS ── */
+  --r-xs:   4px;    /* tags, micro */
+  --r-sm:   8px;    /* badges, inputs */
+  --r-md:   16px;   /* buttons, small cards */
+  --r-lg:   24px;   /* medium cards */
+  --r-xl:   32px;   /* panels, hero blocks */
+  --r-2xl:  48px;   /* large containers */
+  --r-full: 9999px; /* pills, nav links */
+
+  /* ── SHADOWS (warm-tinted, not gray) ── */
+  --shadow-xs: 0 1px 3px rgba(30,27,23,.06);
+  --shadow-sm: 0 2px 8px rgba(30,27,23,.08);
+  --shadow-md: 0 8px 24px rgba(30,27,23,.10), inset 0 1px 0 rgba(255,255,255,.50);
+  --shadow-lg: 0 16px 48px rgba(30,27,23,.12), 0 6px 16px rgba(30,27,23,.07);
+  --shadow-xl: 0 24px 64px rgba(30,27,23,.14);
+  --shadow-forest: 0 8px 32px rgba(28,61,46,.20);
+  --shadow-cta:    0 8px 32px rgba(124,54,38,.28);
+
+  /* ── EASING ── */
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition:  220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
